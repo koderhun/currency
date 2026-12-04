@@ -61,12 +61,15 @@ main {
 .maincenter {
   display: flex;
   justify-content: center;
-  align-items: center;
-  // min-height: calc(100vh - 64px);
+  align-items: flex-end;
+  padding-bottom: 30px;
+  min-height: calc(100vh - $header-height); /* Фолбэк для старых браузеров */
+  min-height: calc(100dvh - $header-height); /* Точная высота видимой области экрана */
 
-  // @media (min-width: $breakpoint) {
-  //   align-items: center;
-  // }
+  @media (min-width: $breakpoint) {
+    align-items: center;
+    padding-bottom: 0;
+  }
 }
 
 .content {
