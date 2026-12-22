@@ -4,7 +4,8 @@ $header-height: 64px;
 $breakpoint: 768px;
 
 :root {
-  --bg: #0faa31;
+  --bg: #40E0D0;
+  --bg-gradient: linear-gradient(to bottom right, #16a34a, #40E0D0);
   --text-color: #fff;
   --max-width: 420px;
   --input-bg: hsl(0deg 0% 100% / 67%);
@@ -48,7 +49,7 @@ html {
   background: var(--bg);
   color: var(--text-color);
 
-  background: linear-gradient(to bottom right, #16a34a, #dc2626);
+  background: var(--bg-gradient);
   background-attachment: fixed; // чтобы градиент не «размазывался» при скролле
 }
 
