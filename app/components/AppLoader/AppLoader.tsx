@@ -1,4 +1,3 @@
-// components/AppLoader/AppLoader.tsx
 'use client'
 import {useEffect, useState} from 'react'
 import {useSettingsStore} from '$/store/settingsStore'

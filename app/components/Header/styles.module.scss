@@ -19,6 +19,11 @@ $breakpoint: 768px;
   white-space: nowrap;
 }
 
+.titleLink {
+  text-decoration: none;
+  color: inherit;
+}
+
 .burger {
   display: flex;
   flex-direction: column;

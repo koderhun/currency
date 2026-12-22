@@ -15,12 +15,11 @@ $breakpoint: 768px;
   --brand-bg: var(--bg);
   --transition: all 0.2s ease;
   --border-color: hsl(0deg 0% 69.02% / 38%);
+  --border-radius: 24px;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    
-  }
+  :root {}
 }
 
 * {
@@ -33,6 +32,16 @@ $breakpoint: 768px;
 html,
 body {
   margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.app {
+  height: 100vh;
+  height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
 }
 
 html {
@@ -63,8 +72,10 @@ main {
   justify-content: center;
   align-items: flex-end;
   padding-bottom: 30px;
-  min-height: calc(100vh - $header-height); /* Фолбэк для старых браузеров */
-  min-height: calc(100dvh - $header-height); /* Точная высота видимой области экрана */
+  min-height: calc(100vh - $header-height);
+  /* Фолбэк для старых браузеров */
+  min-height: calc(100dvh - $header-height);
+  /* Точная высота видимой области экрана */
 
   @media (min-width: $breakpoint) {
     align-items: center;

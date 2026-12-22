@@ -11,7 +11,11 @@ export const Header = () => {
 
   return (
     <header className={s.header}>
-      <h1 className={s.title}>Currency Converter</h1>
+      <h1 className={s.title}>
+        <Link href="/" className={s.titleLink}>
+          Currency Converter
+        </Link>
+      </h1>
 
       <button
         type="button"

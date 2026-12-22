@@ -19,7 +19,9 @@ export default function RootLayout({children}: {children: ReactNode}) {
       <body>
         <StoreHydrator />
         <RatesLoader />
-        <AppLoader>{children}</AppLoader>
+        <div className="app">
+          <AppLoader>{children}</AppLoader>
+        </div>
       </body>
     </html>
   )
